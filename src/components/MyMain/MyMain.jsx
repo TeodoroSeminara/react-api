@@ -32,7 +32,7 @@ function MyMain() {
 
     return (
         <>
-            <div className="container d-flex flex-wrap">
+            <div className="container">
                 {character.map((actress) => (
                     <CardActress
                         key={actress.id}
@@ -41,7 +41,7 @@ function MyMain() {
 
                 ))}
             </div>
-            <div className="container d-flex flex-wrap">
+            <div className="container">
                 {characterActor.map((actor) => (
                     <CardActor
                         key={actor.id}
